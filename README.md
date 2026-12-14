@@ -1,6 +1,6 @@
 # Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
+### DATE: 11-12-2026
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 
@@ -46,9 +46,20 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
+# rendered output:
+<img width="547" height="192" alt="image" src="https://github.com/user-attachments/assets/a2b18093-bc00-46f7-8719-6025a4df6a23" />
 
-### Name:
-### Register Number:
+# Fusion 360:
+<img width="570" height="322" alt="image" src="https://github.com/user-attachments/assets/0a1766a6-1b31-4661-95d3-347db84d075c" />
+
+# ultimate cura:
+<img width="588" height="337" alt="image" src="https://github.com/user-attachments/assets/d4b26fc0-2d0d-4299-a8e8-d8d3db6ad270" />
+
+
+
+
+### Name:Sujan S
+### Register Number: 26018145
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
